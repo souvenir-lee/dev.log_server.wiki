@@ -40,7 +40,7 @@
 + C: consumed time(C: 00h)
 + E: estimated time(E: 00h)
 + G: group(front, back, all)
-+ L: location(client, server, database)
++ L: location(client, server, database, github)
 + R: request related(bug - 버그, duplicate - 중복, invalid - 재현 불가, wontfix - 작업 대상 아님)
 + T: type(feature, request, SR)
 + X: others(그 외 미분류 포함)
