@@ -46,9 +46,12 @@
 + X: others(그 외 미분류 포함)
 <br/><br/>
 ### PR format - [Group] \<Action\> : \<File Name\>
-+ Group: `client`, `server`, `sr` 중 선택
-+ Action: `complete(완료), add(추가), update(수정), fix(디버깅), correct(오류 수정), delete(삭제)`
-+ File Name: `'file name(index.js)'`
++ Group: `front`, `back`, `all` 중 선택
++ 작업 완료된 경우
+  + Action - `complete(완료), add(추가), update(수정), fix(디버깅), correct(오류 수정), delete(삭제)` 중 선택
+  + File Name - `'file name(index.js)'`
++ 작업 진행 중일 경우
+  + In progress: `'file name'`
 <br/><br/>
 ### Commit message format
 + title:
