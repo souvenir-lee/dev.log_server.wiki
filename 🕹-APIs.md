@@ -1,4 +1,4 @@
-[GitBook](https://bit.ly/2FTri9V)
+[링크 Click Here](https://bit.ly/2FTri9V)
    
 ## 로그인 및 회원가입   
 <details><summary>Login API</summary>
