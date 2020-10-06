@@ -74,10 +74,15 @@
 + Node: 12.18.4
 + npm: 6.14.6
 <br/><br/>
-### lint
-+ recommended
+### lint & prettier
++ recommended & v5.6
 <br/><br/>
-### modules
-+ prettier:
-+ 
+### Tools
++ Notion
++ Github - including Projects & Wiki
++ Slack
++ Figma
++ dbiagram
++ GitBook
++ Draw.io
 <br/><br/>
