@@ -1,5 +1,4 @@
 [GitBook](https://bit.ly/2FTri9V)
-#### 최종작성일 : 2020.10.01
    
 ## 로그인 및 회원가입   
 <details><summary>Login API</summary>
