@@ -22,7 +22,7 @@
 - CSS
   - https://heropy.blog/2019/08/17/css-grid/
   - https://studiomeal.com/archives/197
-
+<br/><br/>
 - mysql & sequelize
   - https://wonism.github.io/unknown-sequelize-methods/
   - https://ilmanzo.github.io/programming/2016/05/05/automatic-expiring-of-mysql-rows (event scheduler 관련)
@@ -30,7 +30,7 @@
   - https://rainofpainki.github.io/mysql-time-event/
   - https://extbrain.tistory.com/78 (DATEDIFF, TIMESTAMPDIFF 함수)
   - https://extbrain.tistory.com/58 (DATE_ADD, DATE_SUB 함수)
-
+<br/><br/>
 - Authorization
 
   - https://cheese10yun.github.io/oauth2/ (OAuth2 인증 방식)
@@ -43,7 +43,11 @@
 - Refresh Token
   - https://auth0.com/learn/refresh-tokens/
 
-- AWS
+- CORS
+  - https://evan-moon.github.io/2020/05/21/about-cors/
+  - https://velog.io/@ppou/SOP-CORS
+  - https://www.zerocho.com/category/NodeJS/post/5e9bf5b18dcb9c001f36b275
+  - https://bit.ly/30B7Tlt- AWS
   - https://opentutorials.org/module/432/3742 (SSH key)
   - https://ibm.co/34KVNI7 (SSH key)
   - https://bit.ly/30GbJtH (VPC)
@@ -59,11 +63,7 @@
   - https://smartlinkio.tistory.com/80 (S3, CloudFront CORS 세팅)
   - https://victorydntmd.tistory.com/335 (CloudFront + S3 연동하기)
 
-- CORS
-  - https://evan-moon.github.io/2020/05/21/about-cors/
-  - https://velog.io/@ppou/SOP-CORS
-  - https://www.zerocho.com/category/NodeJS/post/5e9bf5b18dcb9c001f36b275
-  - https://bit.ly/30B7Tlt
-
+<br/><br/>
 - ESlint & Prettier
   - https://feynubrick.github.io/2019/05/20/eslint-prettier.html
+<br/><br/>
