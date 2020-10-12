@@ -47,6 +47,8 @@
   - https://evan-moon.github.io/2020/05/21/about-cors/
   - https://velog.io/@ppou/SOP-CORS
   - https://www.zerocho.com/category/NodeJS/post/5e9bf5b18dcb9c001f36b275
+
+- AWS
   - https://bit.ly/30B7Tlt- AWS
   - https://opentutorials.org/module/432/3742 (SSH key)
   - https://ibm.co/34KVNI7 (SSH key)
